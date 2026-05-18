@@ -7,7 +7,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_PATH = ROOT / "data" / "sample_data.jsonl"
+DATA_PATH = ROOT / "data" / "real_sample.jsonl"
 PRED_PATH = ROOT / "outputs" / "predictions.jsonl"
 
 

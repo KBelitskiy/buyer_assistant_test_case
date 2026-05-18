@@ -14,7 +14,7 @@ from openai import OpenAI
 load_dotenv()
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_PATH = ROOT / "data" / "sample_data.jsonl"
+DATA_PATH = ROOT / "data" / "real_sample.jsonl"
 OUTPUT_PATH = ROOT / "outputs" / "predictions.jsonl"
 
 MODEL = "gpt-4o-mini"
