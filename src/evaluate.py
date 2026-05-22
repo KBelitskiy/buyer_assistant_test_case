@@ -5,6 +5,7 @@
 import argparse
 import json
 from pathlib import Path
+from typing import Optional
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_GOLDEN_PATH = ROOT / "data" / "labeled_cases.jsonl"
@@ -26,7 +27,7 @@ def safe_div(numerator: float, denominator: float) -> float:
     return numerator / denominator if denominator else 0.0
 
 
-def get_score(row: dict, *keys: str) -> int | None:
+def get_score(row: dict, *keys: str) -> Optional[int]:
     for key in keys:
         value = row.get(key)
         if isinstance(value, int) and 0 <= value <= 100:
